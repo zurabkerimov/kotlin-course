@@ -1,0 +1,106 @@
+=== Seven Days to the Invasion ===
+An enemy fleet is approaching. You have 7 days to prepare the colony.
+Reach at least 100 readiness by the end of day 7.
+If energy or budget runs out, the mission fails immediately.
+Trying the same unavailable action twice in a row also causes defeat.
+
+--- Day 1 of 7 ---
+Readiness: 0/100 | Budget: 100 | Energy: 10/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+0 energy)
+Choose 1, 2, or 3: 1
+Event: Rescue of a Stranded Patrol
+  Changes: +12 readiness, 0 budget, -2 energy
+
+--- Day 2 of 7 ---
+Readiness: 30/100 | Budget: 100 | Energy: 4/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+4 energy)
+Warning: Working now will use your last energy.
+Choose 1, 2, or 3: 2
+Event: Engineers Share Shield Designs
+  Changes: +8 readiness, 0 budget, 0 energy
+
+--- Day 3 of 7 ---
+You can now request support from the allied fleet.
+It is available once and does not use a day.
+Readiness: 50/100 | Budget: 70 | Energy: 4/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+4 energy)
+4. Request support
+Warning: Working now will use your last energy.
+Choose 1, 2, 3, or 4: 4
+
+--- Allied support ---
+Budget: 70 | Energy: 4/10
+Support is available once per game and does not use a day.
+After receiving support, choose an action for the same day.
+1. Request budget support  (+20 budget)
+2. Request energy support  (+4 energy)
+0. Back
+Choose 1, 2, or 0: 2
+
+Readiness: 50/100 | Budget: 70 | Energy: 8/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+2 energy)
+Choose 1, 2, or 3: 1
+Event: Raid on an Enemy Depot
+  Changes: +15 readiness, 0 budget, -2 energy
+
+--- Day 4 of 7 ---
+Readiness: 83/100 | Budget: 70 | Energy: 2/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+4 energy)
+Choose 1, 2, or 3: 3
+Event: Field Medics Volunteer
+  Changes: +5 readiness, 0 budget, 0 energy
+
+--- Day 5 of 7 ---
+Readiness: 88/100 | Budget: 70 | Energy: 6/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+4 energy)
+Choose 1, 2, or 3: 1
+Event: Regional Defense Pact
+  Changes: +15 readiness, -10 budget, 0 energy
+
+--- Day 6 of 7 ---
+Readiness: 121/100 | Budget: 60 | Energy: 2/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+4 energy)
+Choose 1, 2, or 3: 3
+Event: Crew Disables an Enemy Beacon
+  Changes: +6 readiness, 0 budget, -1 energy
+
+--- Day 7 of 7 ---
+Readiness: 127/100 | Budget: 60 | Energy: 5/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+4 energy)
+Choose 1, 2, or 3: 2
+Event: Evacuation of the Observatory
+  Changes: -5 readiness, 0 budget, 0 energy
+
+=== Mission report ===
+Victory! The colony is ready to repel the invasion.
+Final readiness: 134/100 | Budget: 30 | Energy: 5
+
+Day-by-day history
+Day 1 | Work | Rescue of a Stranded Patrol | Readiness +30
+Day 2 | Invest | Engineers Share Shield Designs | Readiness +20
+Day 3 | Work | Raid on an Enemy Depot | Readiness +33
+Day 4 | Rest | Field Medics Volunteer | Readiness +5
+Day 5 | Work | Regional Defense Pact | Readiness +33
+Day 6 | Rest | Crew Disables an Enemy Beacon | Readiness +6
+Day 7 | Invest | Evacuation of the Observatory | Readiness +7
+
+Best day: Day 5 (+33 readiness)
+Worst day: Day 4 (+5 readiness)
+Days with readiness lost to events: 7
+Total spent: 70 budget, 17 energy

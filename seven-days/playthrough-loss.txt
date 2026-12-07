@@ -1,0 +1,50 @@
+=== Seven Days to the Invasion ===
+An enemy fleet is approaching. You have 7 days to prepare the colony.
+Reach at least 100 readiness by the end of day 7.
+If energy or budget runs out, the mission fails immediately.
+Trying the same unavailable action twice in a row also causes defeat.
+
+--- Day 1 of 7 ---
+Readiness: 0/100 | Budget: 100 | Energy: 10/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+0 energy)
+Choose 1, 2, or 3: 1
+Event: Offer from Defense Contractors
+  Changes: +15 readiness, -20 budget, 0 energy
+
+--- Day 2 of 7 ---
+Readiness: 33/100 | Budget: 80 | Energy: 6/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+4 energy)
+Choose 1, 2, or 3: 1
+Event: Evacuation of the Observatory
+  Changes: -5 readiness, 0 budget, 0 energy
+
+--- Day 3 of 7 ---
+You can now request support from the allied fleet.
+It is available once and does not use a day.
+Readiness: 46/100 | Budget: 80 | Energy: 2/10
+1. Work    (-4 energy, +18 readiness)
+2. Invest  (-30 budget, +12 readiness)
+3. Rest    (+4 energy)
+4. Request support
+Choose 1, 2, 3, or 4: 1
+You need at least 4 energy to work.
+Choose another action. Repeating this unavailable action will end the mission.
+Choose 1, 2, 3, or 4: 1
+You need at least 4 energy to work.
+
+=== Mission report ===
+Defeat. You tried the same unavailable action twice in a row.
+Final readiness: 46/100 | Budget: 80 | Energy: 2
+
+Day-by-day history
+Day 1 | Work | Offer from Defense Contractors | Readiness +33
+Day 2 | Work | Evacuation of the Observatory | Readiness +13
+
+Best day: Day 1 (+33 readiness)
+Worst day: Day 2 (+13 readiness)
+Days with readiness lost to events: 2
+Total spent: 20 budget, 8 energy
