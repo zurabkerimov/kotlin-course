@@ -1,5 +1,9 @@
 # Seven Days to the Invasion
 
+[Русский](#русский) | [English](#english)
+
+## Русский
+
 Консольная игра на Kotlin. К колонии приближается флот противника, и у игрока есть семь дней, чтобы подготовиться к вторжению.
 
 ## Правила
@@ -36,3 +40,44 @@ java -jar seven-days.jar
 - [playthrough-loss.txt](playthrough-loss.txt) — пример проигрышного прохождения.
 
 События выбираются случайно, поэтому при повторении тех же действий партия может сложиться иначе.
+
+---
+
+## English
+
+A Kotlin console game about preparing a colony for an approaching enemy fleet. You have seven days to get ready for the invasion.
+
+### Rules
+
+You start with 100 budget, 10 energy and 0 readiness. To win, reach at least 100 readiness by the end of day seven while keeping both budget and energy above zero. If either resource falls to zero or below, the game ends in defeat.
+
+Choose one action each day:
+
+- **Work** — spend 4 energy to gain 18 readiness.
+- **Invest** — spend 30 budget to gain 12 readiness.
+- **Rest** — recover up to 4 energy, up to a maximum of 10.
+
+After the action, a random event occurs. Some events have fixed effects, while others depend on your resources or readiness. Events do not repeat within a game. Selecting the same unavailable action twice in a row ends the game in defeat.
+
+### Special rule: allied support
+
+Starting on day three, you may request allied support once per game. Choose 20 budget or up to 4 energy. Energy cannot exceed 10, so energy support is unavailable when it is full. Support does not use a day: you still choose a regular action afterward. You can also leave the support menu without using it.
+
+### Running the game
+
+You need a JDK and the Kotlin/JVM compiler. Run these commands from the `seven-days` directory:
+
+```bash
+kotlinc Player.kt -include-runtime -d seven-days.jar
+java -jar seven-days.jar
+```
+
+In IntelliJ IDEA, you can also open `Player.kt` in a Kotlin/JVM project and run the `main` function.
+
+### Files
+
+- [Player.kt](Player.kt) — the game source code.
+- [playthrough-win.txt](playthrough-win.txt) — an example winning playthrough.
+- [playthrough-loss.txt](playthrough-loss.txt) — an example losing playthrough.
+
+Events are random, so the same actions may lead to a different result in another game.
