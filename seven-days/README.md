@@ -4,7 +4,7 @@
 
 ## Русский
 
-Консольная игра на Kotlin. К колонии приближается флот противника, и у игрока есть семь дней, чтобы подготовиться к вторжению.
+Игра на Kotlin для [Android](android/) и консоли. К колонии приближается флот противника, и у игрока есть семь дней, чтобы подготовиться к вторжению.
 
 ## Правила
 
@@ -22,7 +22,13 @@
 
 Начиная с третьего дня, один раз за партию можно запросить поддержку союзников: 20 единиц бюджета или до 4 единиц энергии. Энергия не может превысить 10, поэтому при полном запасе этот вариант недоступен. Поддержка не тратит день: после неё игрок выбирает обычное действие. Из меню поддержки можно выйти, не расходуя её.
 
-## Запуск
+## Android
+
+Откройте папку [seven-days/android](android/) в Android Studio, дождитесь синхронизации Gradle и запустите модуль **app** на устройстве или эмуляторе с Android 7.0 (API 24) или новее. Для сборки нужен Android SDK 37.
+
+[XML-разметка](android/app/src/main/res/layout/) и [фрагменты](android/app/src/main/java/com/zurabkerimov/sevendays/ui/).
+
+## Запуск в консоли
 
 Нужны JDK и компилятор Kotlin/JVM. Из папки `seven-days` выполните:
 
@@ -45,7 +51,7 @@ java -jar seven-days.jar
 
 ## English
 
-A Kotlin console game about preparing a colony for an approaching enemy fleet. You have seven days to get ready for the invasion.
+A Kotlin game for [Android](android/) and the console about preparing a colony for an approaching enemy fleet. You have seven days to get ready for the invasion.
 
 ### Rules
 
@@ -63,7 +69,11 @@ After the action, a random event occurs. Some events have fixed effects, while o
 
 Starting on day three, you may request allied support once per game. Choose 20 budget or up to 4 energy. Energy cannot exceed 10, so energy support is unavailable when it is full. Support does not use a day: you still choose a regular action afterward. You can also leave the support menu without using it.
 
-### Running the game
+### Android
+
+Open [seven-days/android](android/) in Android Studio, sync Gradle and run **app** on API 24 or later. Building requires Android SDK 37. The app uses XML layouts, three fragments and a support dialog.
+
+### Running the console game
 
 You need a JDK and the Kotlin/JVM compiler. Run these commands from the `seven-days` directory:
 

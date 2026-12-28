@@ -4,7 +4,7 @@
 
 ## Русский
 
-Учебные работы по Kotlin. Репозиторий содержит консольные проекты, выполненные во время изучения языка.
+Учебные работы по Kotlin. В репозитории есть консольная игра и её [Android-версия](seven-days/android/) на XML и фрагментах.
 
 ## Проекты
 
@@ -12,7 +12,7 @@
 
 ## English
 
-Kotlin coursework and console projects created while learning the language.
+Kotlin coursework with console and [Android](seven-days/android/) versions of the game.
 
 ### Projects
 
