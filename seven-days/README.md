@@ -1,93 +1,79 @@
 # Seven Days to the Invasion
 
-[Русский](#русский) | [English](#english)
+[Русский](#русский) | [English](#english) | [Kotlin Course](../)
 
 ## Русский
 
-Игра на Kotlin для [Android](android/) и консоли. К колонии приближается флот противника, и у игрока есть семь дней, чтобы подготовиться к вторжению.
+**Задание №1.** Консольная игра на Kotlin. До вторжения осталось семь дней. Чтобы защитить колонию, нужно набрать минимум 100 очков готовности к концу седьмого дня и сохранить бюджет и энергию выше нуля.
 
-## Правила
+[Android-версия игры — задание №2](android/)
 
-В начале партии есть 100 единиц бюджета, 10 единиц энергии и 0 очков готовности. Чтобы победить, к концу седьмого дня нужно набрать не меньше 100 очков готовности и сохранить положительные бюджет и энергию. Если любой из этих ресурсов опустится до нуля или ниже, игра закончится поражением.
+### Как играть
 
-Каждый день игрок выбирает одно действие:
+В начале партии у вас 100 единиц бюджета, 10 единиц энергии и 0 очков готовности. Каждый день введите номер одного действия.
 
-- **Work** — потратить 4 энергии и получить 18 готовности.
-- **Invest** — потратить 30 бюджета и получить 12 готовности.
-- **Rest** — восстановить до 4 энергии, максимум до 10.
+| Ввод | Действие | Результат |
+|---|---|---|
+| 1 | Work | −4 энергии, +18 готовности |
+| 2 | Invest | −30 бюджета, +12 готовности |
+| 3 | Rest | До +4 энергии, максимум 10 |
 
-После действия происходит случайное событие. Одни события имеют фиксированный эффект, а исход других зависит от текущих ресурсов или готовности. Событие не повторяется в одной партии. Если два раза подряд выбрать одно и то же действие, для которого не хватает ресурсов, наступит поражение.
+Если бюджет или энергия заканчиваются, партия сразу проиграна. Если ресурсов на действие не хватает, можно выбрать другое. Повтор той же неудачной попытки подряд приводит к поражению.
 
-## Особое правило: поддержка союзников
+Если после действия остались и деньги, и энергия, происходит одно из 16 случайных событий. Некоторые зависят от запаса ресурсов или готовности колонии. За одну партию событие не повторяется.
 
-Начиная с третьего дня, один раз за партию можно запросить поддержку союзников: 20 единиц бюджета или до 4 единиц энергии. Энергия не может превысить 10, поэтому при полном запасе этот вариант недоступен. Поддержка не тратит день: после неё игрок выбирает обычное действие. Из меню поддержки можно выйти, не расходуя её.
+С третьего дня пункт **4** открывает меню поддержки союзников. Один раз за игру можно получить 20 единиц бюджета или до 4 единиц энергии. При полной энергии доступен только бюджет. Поддержка не расходует ход. Чтобы выйти из меню без запроса, введите **0**.
 
-## Android
+### Запуск
 
-Откройте папку [seven-days/android](android/) в Android Studio, дождитесь синхронизации Gradle и запустите модуль **app** на устройстве или эмуляторе с Android 7.0 (API 24) или новее. Для сборки нужен Android SDK 37.
-
-[XML-разметка](android/app/src/main/res/layout/) и [фрагменты](android/app/src/main/java/com/zurabkerimov/sevendays/ui/).
-
-## Запуск в консоли
-
-Нужны JDK и компилятор Kotlin/JVM. Из папки `seven-days` выполните:
+Откройте [Player.kt](Player.kt) в проекте Kotlin/JVM в IntelliJ IDEA и запустите `main`. Если установлены JDK и компилятор Kotlin, можно выполнить эти команды из папки `seven-days`.
 
 ```bash
 kotlinc Player.kt -include-runtime -d seven-days.jar
 java -jar seven-days.jar
 ```
 
-В IntelliJ IDEA также можно открыть `Player.kt` в Kotlin/JVM-проекте и запустить функцию `main`.
+### Примеры прохождения
 
-## Файлы
+- [Победа](playthrough-win.txt) — 134 очка готовности, 30 единиц бюджета и 5 единиц энергии.
+- [Поражение](playthrough-loss.txt) — игрок дважды подряд выбрал одно и то же недоступное действие.
 
-- [Player.kt](Player.kt) — код игры.
-- [playthrough-win.txt](playthrough-win.txt) — пример победного прохождения.
-- [playthrough-loss.txt](playthrough-loss.txt) — пример проигрышного прохождения.
-
-События выбираются случайно, поэтому при повторении тех же действий партия может сложиться иначе.
-
----
+События выпадают случайно, поэтому одинаковые действия могут привести к разным результатам.
 
 ## English
 
-A Kotlin game for [Android](android/) and the console about preparing a colony for an approaching enemy fleet. You have seven days to get ready for the invasion.
+**Assignment 1.** A Kotlin console game. You have seven days to prepare the colony for an invasion. Reach at least 100 readiness by the end of day seven and keep both budget and energy above zero.
 
-### Rules
+[Android version — assignment 2](android/#english)
 
-You start with 100 budget, 10 energy and 0 readiness. To win, reach at least 100 readiness by the end of day seven while keeping both budget and energy above zero. If either resource falls to zero or below, the game ends in defeat.
+### How to play
 
-Choose one action each day:
+You start with 100 budget, 10 energy and 0 readiness. Enter one action number each day.
 
-- **Work** — spend 4 energy to gain 18 readiness.
-- **Invest** — spend 30 budget to gain 12 readiness.
-- **Rest** — recover up to 4 energy, up to a maximum of 10.
+| Input | Action | Effect |
+|---|---|---|
+| 1 | Work | −4 energy, +18 readiness |
+| 2 | Invest | −30 budget, +12 readiness |
+| 3 | Rest | Recover up to 4 energy, capped at 10 |
 
-After the action, a random event occurs. Some events have fixed effects, while others depend on your resources or readiness. Events do not repeat within a game. Selecting the same unavailable action twice in a row ends the game in defeat.
+Running out of budget or energy ends the game immediately. If you cannot afford an action, you can choose another one. Trying the same unavailable action twice in a row ends the game in defeat.
 
-### Special rule: allied support
+If you still have both money and energy after your action, one of 16 random events occurs. Some outcomes depend on your resources or readiness. Events never repeat within a game.
 
-Starting on day three, you may request allied support once per game. Choose 20 budget or up to 4 energy. Energy cannot exceed 10, so energy support is unavailable when it is full. Support does not use a day: you still choose a regular action afterward. You can also leave the support menu without using it.
+From day three, enter **4** to request allied support. Once per game, you can gain 20 budget or recover up to 4 energy without using a turn. Only budget support is available at full energy. Enter **0** to leave the menu without using support.
 
-### Android
+### Running the game
 
-Open [seven-days/android](android/) in Android Studio, sync Gradle and run **app** on API 24 or later. Building requires Android SDK 37. The app uses XML layouts, three fragments and a support dialog.
-
-### Running the console game
-
-You need a JDK and the Kotlin/JVM compiler. Run these commands from the `seven-days` directory:
+Open [Player.kt](Player.kt) in a Kotlin/JVM project in IntelliJ IDEA and run `main`. With the JDK and Kotlin compiler installed, you can also run these commands from `seven-days`.
 
 ```bash
 kotlinc Player.kt -include-runtime -d seven-days.jar
 java -jar seven-days.jar
 ```
 
-In IntelliJ IDEA, you can also open `Player.kt` in a Kotlin/JVM project and run the `main` function.
+### Sample playthroughs
 
-### Files
+- [Victory](playthrough-win.txt) — 134 readiness, 30 budget and 5 energy.
+- [Defeat](playthrough-loss.txt) — the player tried the same unavailable action twice in a row.
 
-- [Player.kt](Player.kt) — the game source code.
-- [playthrough-win.txt](playthrough-win.txt) — an example winning playthrough.
-- [playthrough-loss.txt](playthrough-loss.txt) — an example losing playthrough.
-
-Events are random, so the same actions may lead to a different result in another game.
+Random events can change the outcome even if you repeat the same moves.
